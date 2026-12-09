@@ -15,22 +15,23 @@ I decided to release it because I know others might run into the same problem I 
 ## What you need
 
 - Windows 10 or 11, 64-bit.
-- The .NET 10 SDK, to build it. There is no installer or ready-made exe yet.
 - A folder that holds your portable games, one game per subfolder.
+
+You do not need to install .NET or anything else. The download has everything built in.
 
 ## Getting the launcher
 
-On the GitHub page, use the "Code" button, then "Download ZIP", and unzip it to a folder you like. Or, if you use git, type:
-
-  git clone https://github.com/Ahmad-t-Albahar/AudioGamesLauncher
+1. Go to the Releases page of this repository: https://github.com/Ahmad-t-Albahar/AudioGamesLauncher/releases
+2. Under the latest release, download AudioGamesLauncher-win-x64.zip.
+3. Unzip it to a folder you like. No installation is needed.
 
 ## Starting the launcher
 
-Open a Command Prompt or PowerShell window in the launcher's folder and type:
-
-  dotnet run --project src/GamesLauncher.App
+Open the folder and press Enter on AudioGamesLauncher.exe. Windows may warn you that the program is not recognised, because it is new and not signed. If it does, choose "More info", then "Run anyway".
 
 The first time, a welcome message opens. Press Enter, then choose your games folder. The launcher scans it and tells you what it found, for example "Found 18 games, 3 need confirming, 0 missing, 70 folders skipped." Focus ends in the games list.
+
+If you start the launcher while it is already running, the window that is already open comes to the front.
 
 ## Using the window
 
@@ -92,10 +93,13 @@ If a saved file is damaged and cannot be read, the launcher says so, keeps a cop
 - No update checking or downloading yet. Games with a website entered in Edit details can open it with Ctrl+W.
 - Zips and installers are not unpacked or installed. Only folders that already hold a game are listed.
 - Games made for mainstream engines or the web, such as HTML games, are skipped unless you add them by hand.
-- There is no installer, so you build it with the .NET SDK.
+- There is no installer. Unzip it and run it.
 
 ## Building and testing
 
+You only need this if you want to change the launcher or build it yourself. Install the .NET 10 SDK from https://dotnet.microsoft.com/download/dotnet/10.0 first.
+
+- Run from the code: dotnet run --project src/GamesLauncher.App
 - Build: dotnet build
 - Tests that do not open windows: dotnet test tests/GamesLauncher.Core.Tests
 - Everything, including the window tests: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check.ps1

@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GamesLauncher.App/GamesLauncher.App.csproj" />
+    <Project Path="src/GamesLauncher.Core/GamesLauncher.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GamesLauncher.Core.Tests/GamesLauncher.Core.Tests.csproj" />
+    <Project Path="tests/GamesLauncher.UiTests/GamesLauncher.UiTests.csproj" />
+    <Project Path="tests/HiddenDesktopRunner.Tests/HiddenDesktopRunner.Tests.csproj" />
+    <Project Path="tests/TestGame/TestGame.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/AnnounceProbe/AnnounceProbe.csproj" />
+    <Project Path="tools/HiddenDesktopRunner/HiddenDesktopRunner.csproj" />
+  </Folder>
+</Solution>

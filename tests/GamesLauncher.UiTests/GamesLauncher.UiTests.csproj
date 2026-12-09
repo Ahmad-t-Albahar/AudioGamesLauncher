@@ -1,0 +1,18 @@
+<Project Sdk="MSTest.Sdk/4.5.3">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="FlaUI.UIA3" Version="5.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- AppSession writes library.json through Core's LibraryStore, exactly as the app reads it. -->
+    <ProjectReference Include="..\..\src\GamesLauncher.Core\GamesLauncher.Core.csproj" />
+    <!-- Build the probe and the app first; the tests start their exes from
+         <project>/bin/<Configuration>/net10.0-windows. -->
+    <ProjectReference Include="..\..\tools\AnnounceProbe\AnnounceProbe.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\src\GamesLauncher.App\GamesLauncher.App.csproj" ReferenceOutputAssembly="false" />
+    <!-- The stand-in game whose copies are the fixture's game exes (PlayTests). -->
+    <ProjectReference Include="..\TestGame\TestGame.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+</Project>

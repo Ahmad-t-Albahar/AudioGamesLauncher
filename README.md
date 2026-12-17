@@ -61,7 +61,7 @@ The menus are Game (Alt+G), Library (Alt+L), Settings (Alt+S) and Help (Alt+H). 
 
 If a command does not apply, for example Ctrl+R on a game with no readme, it is not greyed out. It tells you why, in plain words.
 
-In NVDA, the status bar shows the latest message. Press NVDA+End to read it.
+In NVDA, the status bar shows the latest message. To read it, press NVDA+End with the Desktop keyboard layout, or NVDA+Shift+End with the Laptop layout. Press the keys twice to hear it spelled out, or three times to copy it to the clipboard.
 
 ## Games that need confirming
 
@@ -69,7 +69,7 @@ When a game folder has several exes, the launcher ranks them and picks the best 
 
 ## Folders that were skipped
 
-Some folders hold no game program: mods, HTML games, content only. They are skipped, not hidden. Library, then Skipped folders (Alt+L, then S) lists each one with its reason. If a skipped folder really does hold a game, choose "Add anyway" and pick its program.
+Some folders don't contain a game you can launch. In my case, my Games folder had mods, HTML games and similar content. These folders are skipped, not hidden. Library, then Skipped folders (Alt+L, then S) lists each one with its reason. If a skipped folder really does hold a game, choose "Add anyway" and pick its program.
 
 You can also add a game by hand with Library, then Add a game by hand (Alt+L, then A).
 
